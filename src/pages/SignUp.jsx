@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import "./SignUp.css";
 
-function SignUp({ onClose }) {
+function SignUp({ onClose }){
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -18,7 +18,7 @@ function SignUp({ onClose }) {
 
     try {
       const res = await fetch(
-        `${import.meta.env.VITE_BACKEND_URL}auth/signup`,
+        `${import.meta.env.VITE_BACKEND_URL}/api/auth/signup`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

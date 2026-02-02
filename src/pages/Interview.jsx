@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import QuestionGenerator from "../components/QuestionGenerator.jsx";
 import VideoRecorder from "../components/VideoRecorder.jsx";
 import SpeechToText from "../components/SpeechToText.jsx";
-// import "../pages";
+import "./interview.css";
 import { useNavigate } from "react-router-dom";
 
 function Interview() {

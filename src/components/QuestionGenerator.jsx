@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_KEY = "AIzaSyC3taEirC-WTm2kFbbGr9I1wwPVFpoUrvU"; // ⚠️ must start with AIza
+const API_KEY = "AIzaSyDiJ-7Lv2xOq1sLSia9j3SaSVO7nU4ljEc"; // ⚠️ must start with AIza
 
 function QuestionGenerator({ onQuestionsReady }) {
   const [topic, setTopic] = useState("");
