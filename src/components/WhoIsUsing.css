@@ -1,0 +1,48 @@
+.who-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 50px;
+  background-color: #ffffff;
+  gap: 50px;
+  
+}
+
+.who-image {
+  flex: 1;
+}
+
+.who-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  margin-left: 60px;
+}
+
+.who-content {
+  flex: 1;
+}
+
+.who-tag {
+  display: inline-block;
+  color: #6c63ff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.who-content h2 {
+  margin-top: -1px;
+  width: 80%;
+  font-size: 36px;
+  color: #1e1e2f;
+  margin-bottom: 20px;
+  line-height: 40px;
+  
+}
+
+.who-content p {
+  font-size: 18px;
+  color: #555;
+  width: 80%;
+  line-height: 1.6;
+}

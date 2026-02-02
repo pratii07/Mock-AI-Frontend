@@ -1,0 +1,76 @@
+.interview-container {
+  display: flex;
+  margin: 80px;
+  margin-top: 140px;
+  padding: 20px;
+  background: #ffffff;
+  max-width: 1400px;
+  
+}
+
+/* Questions Panel */
+.questions-panel {
+  flex: 1;
+  background: rgb(252, 245, 245);
+  padding: 20px;
+  border-radius: 10px;
+  /* overflow-y: auto; */
+  max-width: 700px;
+  height: fit-content;
+  margin-left:70px;
+  margin-top: 40px;
+}
+
+/* Video Panel */
+.video-panel {
+  width: 35%;
+  border-radius: 10px;
+    height: fit-content;
+    margin-top: 40px;
+  display: flex;
+  margin-left: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items:flex-start;
+}
+
+/* Questions List */
+.questions-list {
+  margin-top: 15px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.questions-list li {
+  margin-bottom: 10px;
+}
+
+/* Quote styling */
+.quote {
+  margin-top: 30px;
+  color: #555;
+  font-style: italic;
+}
+
+
+.image-panel {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-panel img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.video-panel {
+  width: 40%;
+  border-radius: 12px;
+}
+
+button{
+    margin-left: 10px;
+}

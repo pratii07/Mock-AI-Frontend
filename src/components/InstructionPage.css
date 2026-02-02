@@ -1,0 +1,25 @@
+.instruction-container {
+  max-width: 700px;
+  height: 610px;
+  margin-top: 140px;
+  margin-left: 400px;
+  padding: 20px;
+  font-family: sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.instruction-list li {
+  margin-bottom: 15px;
+}
+
+.tip-box {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  border-radius: 6px;
+  color: #856404;
+}
