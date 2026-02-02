@@ -6,7 +6,7 @@ function SignUp({ onClose }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    password: ""
+    password: "",
   });
 
   const handleChange = (e) => {
@@ -17,11 +17,14 @@ function SignUp({ onClose }) {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:5000/api/auth/Signup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData)
-      });
+      const res = await fetch(
+        `${import.meta.env.VITE_BACKEND_URL}auth/signup`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData),
+        },
+      );
 
       const data = await res.json();
       alert(data.message);
